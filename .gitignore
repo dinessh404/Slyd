@@ -1,0 +1,28 @@
+﻿# Android build & cache
+slyd-android/.gradle/
+slyd-android/.kotlin/
+slyd-android/app/build/
+slyd-android/build/
+*.apk
+*.aab
+*.keystore
+*.jks
+local.properties
+
+# Desktop overlay dependencies & builds
+slyd-overlay/node_modules/
+slyd-overlay/dist/
+slyd-overlay/src-tauri/target/
+*.exe
+*.msi
+
+# Editor & OS junk
+.vscode/
+slyd-overlay/.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs & env
+*.log
+.env
+.env.local

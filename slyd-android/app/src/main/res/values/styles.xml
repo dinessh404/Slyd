@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.Slyd" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#245341</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#0C6779</item>
+        <item name="colorTertiary">#7A4E0B</item>
+        <item name="android:windowBackground">#F4FBF5</item>
+        <item name="android:statusBarColor">#F4FBF5</item>
+    </style>
+</resources>
