@@ -1,7 +1,7 @@
 <div align="center">
   <br />
-  <img src="./slyd_logo.png" alt="SLYD" width="96" style="border-radius: 20px;" />
-  <h1>Slyd</h1>
+  <img src="./slyd_logo.png" alt="Slyd" width="96" style="border-radius: 20px;" />
+  <h1>SLYD</h1>
   <p><b>AirDrop speed for Windows → Android. Zero cloud. Zero cables.</b></p>
   <p>Press <code>Alt + S</code>, drop a file, and listen to the engine rev while it flies over your LAN.</p>
 
